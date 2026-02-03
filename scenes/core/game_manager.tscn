@@ -1,3 +1,33 @@
 [gd_scene format=3 uid="uid://dbmjn77oufo1e"]
 
+[ext_resource type="Texture2D" uid="uid://be8fm6wyudt4c" path="res://icon.svg" id="1_k3ko1"]
+
 [node name="GameManager" type="Node" unique_id=978819608]
+
+[node name="Control" type="Control" parent="." unique_id=2068291734]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="SubViewportContainer" type="SubViewportContainer" parent="Control" unique_id=122027912]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+stretch = true
+
+[node name="SubViewport" type="SubViewport" parent="Control/SubViewportContainer" unique_id=790441470]
+handle_input_locally = false
+size = Vector2i(1152, 648)
+size_2d_override = Vector2i(1152, 648)
+size_2d_override_stretch = true
+render_target_update_mode = 4
+
+[node name="Sprite2D" type="Sprite2D" parent="Control/SubViewportContainer/SubViewport" unique_id=1981176682]
+position = Vector2(82, 82)
+texture = ExtResource("1_k3ko1")

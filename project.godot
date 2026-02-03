@@ -16,7 +16,7 @@ config/icon="res://icon.svg"
 
 [autoload]
 
-Globals="*uid://03vl5r6lk3am"
+Globals="*res://scripts/core/Globals.cs"
 
 [dotnet]
 
