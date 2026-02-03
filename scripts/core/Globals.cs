@@ -14,6 +14,9 @@ namespace Game.Core
 			Instance = this;
 			
 			Logger.Info("Loading Globals...");
+			Logger.Debug("Loading Globals...");
+			Logger.Warning("Loading Globals...");
+			Logger.Error("Loading Globals...");
 		}
 
 	}
